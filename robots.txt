@@ -1,0 +1,21 @@
+User-Agent: *
+Disallow: /page97109366.html
+Disallow: /menu
+Disallow: /page97161586.html
+Disallow: /footer
+Disallow: /page100575206.html
+Disallow: /header
+Disallow: /page101243436.html
+Disallow: /error
+Disallow: /tilda/form*
+Disallow: /tilda/rec*
+Disallow: /tilda/click*
+Disallow: /tilda/scroll*
+Disallow: /tilda/popup*
+Disallow: /tilda/cart*
+Disallow: /tilda/product*
+Disallow: /tilda/event*
+Disallow:
+
+
+Sitemap: https://zgardenhotel.com/sitemap.xml
